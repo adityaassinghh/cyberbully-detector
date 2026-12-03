@@ -1,0 +1,6 @@
+# Only needed to fine-tune / run the transformer model.
+# Install PyTorch first for your machine (CPU or CUDA): https://pytorch.org/get-started/locally/
+-r requirements.txt
+torch>=2.2
+transformers>=4.40
+sentencepiece>=0.2
